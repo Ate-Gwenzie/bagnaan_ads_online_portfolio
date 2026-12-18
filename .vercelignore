@@ -1,0 +1,5 @@
+legacy-xampp/
+test/
+.env
+.env.*
+!.env.example
