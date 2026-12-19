@@ -1,4 +1,5 @@
 legacy-xampp/
+database/
 test/
 .env
 .env.*

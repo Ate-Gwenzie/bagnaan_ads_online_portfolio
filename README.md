@@ -25,6 +25,7 @@ Open the live site in any browser:
 ## 3. Project Structure
 - `public/index.html` — Portfolio webpage
 - `api/user_api.js` — Vercel serverless API connected to Supabase
+- `database/personal_info.sql` — Complete database file (tables + current data)
 - `supabase/schema.sql` — PostgreSQL tables, RLS policies, and Storage bucket setup
 - `supabase/seed.sql` — Initial portfolio data
 - `vercel.json` — Vercel configuration
